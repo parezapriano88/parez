@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  background: #0b1a33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 900px;
+  padding: 20px;
+}
+
+/* Card utama */
+.card {
+  border: 2px solid gold;
+  border-radius: 20px;
+  padding: 30px 20px;
+  color: gold;
+  text-align: center;
+  position: relative;
+}
+
+/* Judul */
+.card h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* Konten */
+.content {
+  text-align: left;
+}
+
+.item {
+  margin-bottom: 20px;
+}
+
+.item h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.item p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e6d9a2;
+}
+
+/* RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .card h1 {
+    font-size: 30px;
+  }
+
+  .item p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px 15px;
+  }
+
+  .card h1 {
+    font-size: 24px;
+  }
+
+  .item h2 {
+    font-size: 18px;
+  }
+
+  .item p {
+    font-size: 12px;
+  }
+}
